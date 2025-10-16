@@ -1,0 +1,199 @@
+
+.header {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+    color: white;
+}
+
+.interface{
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+/*Estilo do Cabecalho*/
+
+header{
+    padding: 40px  4%;
+}
+
+.interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+header a:hover{
+color: white;
+background-color: #0000ff8d;
+border-radius: 15px;
+padding: 5px;
+transform: scale(1.05);
+display: inline-block;
+transition: .2s;
+}
+
+header nav ul{
+    list-style-type: none;
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+.btn-contacto button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 500; 
+    background-color: white;
+    border: 0;
+    border-radius: 30px;
+}
+
+.btn-contacto button:hover{
+box-shadow: 0px 2px 10px rgb(0, 170, 255);
+}
+
+/*Seccao Topo do Site*/
+.topo-do-site {
+    padding: 80px 0;
+    color: #fff;
+} 
+
+.interface {
+    max width: 1200px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.txt-topo-site {
+    flex: 1; 
+    min-width: 300px;
+}
+
+.txt-topo-site h1 {
+    font-size: 2.0em;
+    margin-bottom: 10px;
+}
+
+.txt-topo-site p {
+    line-height: 1.6em;
+    color: #ccc;
+
+}
+
+.btn-contacto button {
+    background-color: #0000ff;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-contacto button:hover {
+    transform: scale(1.05);
+}
+
+/*Imagem*/
+.img-topo-site {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-items: center;
+}
+
+.img-topo-site img {
+    width: 170px;
+    border-radius: 40%;
+    padding: 20px;
+    animation: flutuar 3s ease-in-out infinite;
+}
+ 
+/*SECCAO DE HABILIDADES*/
+
+.Habilidades h2{
+    text-align: center;
+    font-size: 2em;
+    color: white;
+}
+.habilidades{
+    background-color: #000;
+    color: #fff;
+    padding: 80px 0;
+}
+
+.habilidades .interface{
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.habilidades .titulo{
+    font-size: 2rem;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+
+.habilidades .flex{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.habilidades-box {
+    background-color: #111;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    padding: 30px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.habilidades-box:hover {
+    border-color: blue;
+    transform: translateY(-8px);
+}
+
+.habilidades-box h3 {
+    color: blue;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.habilidades-box p {
+    color: #fff;
+    line-height: 1.5;
+}
+
+.Projecto-titulo{
+    font-family: 'Times New Roman', Times, serif;
+    color:#fff;
+    text-align: center;
+}
